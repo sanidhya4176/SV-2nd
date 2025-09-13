@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Our 2nd Anniversary ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      scroll-behavior: smooth;
+      color: #333;
+      background: #fff;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+    section {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px;
+    }
+    .content {
+      max-width: 800px;
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 1s ease;
+      position: relative;
+      z-index: 2;
+    }
+    section.show .content {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    h1,
+    h2 {
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 3rem;
+      color: #d63384;
+    }
+    h2 {
+      font-size: 2.2rem;
+      color: #c2185b;
+    }
+    p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+    img {
+      width: 80%;
+      max-width: 500px;
+      /* height and object-fit removed for natural size */
+      border-radius: 15px;
+      margin: 20px 0;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 8px 0;
+      font-size: 1.2rem;
+    }
+    ul li::before {
+      content: '💖 ';
+    }
+    footer {
+      background: #fff0f6;
+      text-align: center;
+      padding: 20px;
+      font-size: 1rem;
+      color: #c2185b;
+      position: relative;
+      z-index: 2;
+    }
+    /* Gradient backgrounds */
+    .cover {
+      background: linear-gradient(135deg, #ffd6e8, #fff);
+    }
+    .beginning {
+      background: linear-gradient(135deg, #ffe0ec, #fff);
+    }
+    .outing {
+      background: linear-gradient(135deg, #ffd1e8, #fff);
+    }
+    .saree {
+      background: linear-gradient(135deg, #ffcfe2, #fff);
+    }
+    .lastmeet {
+      background: linear-gradient(135deg, #ffdce8, #fff);
+    }
+    .distance {
+      background: linear-gradient(135deg, #ffe6f0, #fff);
+    }
+    .love {
+      background: linear-gradient(135deg, #ffd9ec, #fff);
+    }
+    .promise {
+      background: linear-gradient(135deg, #ffd4e5, #fff);
+    }
+    .ending {
+      background: linear-gradient(135deg, #ffcfe2, #fff);
+    }
+    @keyframes heartbeat {
+      0% {
+        transform: scale(1);
+      }
+      20% {
+        transform: scale(1.15);
+      }
+      40% {
+        transform: scale(0.95);
+      }
+      60% {
+        transform: scale(1.1);
+      }
+      80% {
+        transform: scale(0.98);
+      }
+      100% {
+        transform: scale(1);
+      }
+    }
+    section.show h1,
+    section.show h2 {
+      animation: heartbeat 1.2s ease;
+    }
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+    .heart {
+      position: absolute;
+      bottom: -20px;
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+      opacity: 0.8;
+    }
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0.8;
+      }
+      50% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.3);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hearts"></div>
+<section class="cover">
+  <div class="content">
+    <h1>Our 2 Years Together ❤️</h1>
+	<div class="sticky-note note1">You make me smile every day!</div>
+    <div class="sticky-note note2">Remember our first trip?</div>
+    <div class="sticky-note note3">Forever is ours 💖</div>
+    <div class="sticky-note note4">Best friends & lovers!</div>
+    <div class="sticky-note note5">Our dreams and adventures 🌟</div>
+    <div class="sticky-note note6">Together, always & forever 💞</div>
+  </div>
+</section>
+<style>
+  .cover {
+    position: relative;
+  }
+  .sticky-note {
+    position: absolute;
+    width: 140px;
+    height: 130px;
+    padding: 15px 10px;
+    background: #f9d5e5; /* pastel pink */
+    border: 1px solid #eba4b4;
+    color: #8b3a55;
+    box-shadow: 3px 3px 8px rgba(139,58,85,0.3);
+    font-size: 1rem;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    transform-origin: top left;
+    overflow: hidden;
+  }
+  /* note 1 - bottom left, far from heading */
+  .note1 {
+    bottom: 180px;
+    left: -220px;
+    top: auto;
+    transform: rotate(-5deg);
+  }
+  /* note 2 - near top right */
+  .note2 {
+    top: 90px;
+    right: -220px;
+    transform: rotate(10deg);
+  }
+  .note3 {
+   top: 80px;   /* moved down */
+   left: -280px;
+   right: auto;
+   bottom: auto;
+   transform: rotate(7deg);
+  }
+  /* note 4 - bottom right far */
+  .note4 {
+    bottom: 180px;
+    right: -220px;
+    transform: rotate(-10deg);
+  }
+  /* note 5 - far above heading, centered */
+  .note5 {
+    top: -220px;
+    left: 50%;
+    transform: translateX(-50%) rotate(12deg);
+  }
+  /* note 6 - below heading, centered */
+  .note6 {
+    bottom: -160px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-15deg);
+  }
+</style>
+  </section>
+  <section class="beginning">
+    <div class="content">
+      <h2>Where It All Started 🌸</h2>
+      <img src="1757750395671.jpg" alt="Our beginning" />
+      <p>It began with a smile… I didn’t know then you’d be my whole world.</p>
+    </div>
+  </section>
+  <section class="outing">
+    <div class="content">
+      <h2>Our First Outing 💕</h2>
+      <img src="1757750395688.jpg" alt="Our first outing" />
+      <p>That first adventure together — the start of magic.</p>
+    </div>
+  </section>
+  <section class="saree">
+    <div class="content">
+      <h2>The Day You Took My Breath Away ✨</h2>
+      <img src="1757750395651.jpg" alt="You in saree" />
+      <p>In your saree, we weren’t just kids anymore… we looked like forever. ❤️</p>
+    </div>
+  </section>
+  <section class="lastmeet">
+    <div class="content">
+      <h2>The Goodbye That Wasn’t 💔</h2>
+      <img src="1757782742116.jpg" alt="Our last meetup" />
+      <p>Our last Bakewell ki ice cream before distance….</p>
+    </div>
+  </section>
+  <section class="distance">
+    <div class="content">
+      <h2>Miles Apart, Always Close 🌍</h2>
+      <img src="1757750395573.jpg" alt="Long distance love" />
+      <p>Distance only made us stronger.</p>
+    </div>
+  </section>
+  <section class="love">
+    <div class="content">
+      <h2>Because of You ❤️</h2>
+      <ul>
+        <li>Your laugh that makes my world brighter</li>
+        <li>The way you care about me</li>
+        <li>How you never let me feel alone</li>
+        <li>Your eyes that speak love without words</li>
+      </ul>
+    </div>
+  </section>
+<section class="promise">
+  <div class="content">
+    <h2>Forever Us 💍</h2>
+    <div class="promise-jar">
+      <p id="promise-text">No matter the miles, I promise you my forever.</p>
+      <button onclick="nextPromise()">💖 Next Promise</button>
+    </div>
+  </div>
+</section>
+
+<style>
+  .promise-jar {
+    margin-top: 20px;
+    background: rgba(255,255,255,0.8);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  }
+  .promise-jar p {
+    font-size: 1.3rem;
+    color: #c2185b;
+    margin-bottom: 15px;
+    transition: opacity 0.5s ease;
+  }
+  .promise-jar button {
+    background: #d63384;
+    border: none;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  .promise-jar button:hover {
+    background: #c2185b;
+  }
+</style>
+
+<script>
+  const promises = [
+    "I promise to always make you laugh when you’re sad 💕",
+    "I promise to hold your hand through every storm 🌧️",
+    "I promise to cheer for your dreams louder than anyone 🌟",
+    "I promise you endless late-night talks and silly fights 🥰",
+    "I promise you my forever, no matter what 💍"
+  ];
+  let promiseIndex = 0;
+  const promiseText = document.getElementById("promise-text");
+
+  function nextPromise() {
+    promiseIndex = (promiseIndex + 1) % promises.length;
+    promiseText.style.opacity = 0;
+    setTimeout(() => {
+      promiseText.textContent = promises[promiseIndex];
+      promiseText.style.opacity = 1;
+    }, 500);
+  }
+
+  // Change promise automatically every 5 seconds
+  setInterval(nextPromise, 5000);
+</script>
+  </section>
+  <section class="ending">
+    <div class="content">
+      <h1>Happy 2nd Anniversary, My Love ❤️</h1>
+      <p>Forever is just the beginning for us.</p>
+    </div>
+  </section>
+  <footer>
+    Made with 💖 just for you
+  </footer>
+  <script>
+    const sections = document.querySelectorAll('section');
+    const observer = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('show');
+          }
+        });
+      },
+      { threshold: 0.3 }
+    );
+    sections.forEach(section => observer.observe(section));
+
+    const heartsContainer = document.querySelector('.hearts');
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.textContent = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.fontSize = 15 + Math.random() * 25 + 'px';
+      heart.style.animationDuration = 4 + Math.random() * 4 + 's';
+      heart.style.color = Math.random() > 0.5 ? '#d63384' : '#ffffff';
+      heartsContainer.appendChild(heart);
+      setTimeout(() => {
+        heart.remove();
+      }, 8000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+</body>
+</html>
